@@ -1,6 +1,6 @@
 # ITAI 2377 Data Science Coursework
 
-This folder collects six notebooks and the original portfolio presentation from coursework at Houston City College.
+This folder collects six notebooks and the portfolio presentation from coursework at Houston City College.
 
 ## Notebooks
 
@@ -19,6 +19,5 @@ Open a notebook in Google Colab or Jupyter and run its cells from top to bottom.
 
 ## Presentation
 
-- [`Pf_HoangLe_ITAI2377.pptx`](Pf_HoangLe_ITAI2377.pptx) is the original uploaded presentation, preserved unchanged.
-- [`Pf_HoangLe_ITAI2377_with_screenshots.pptx`](Pf_HoangLe_ITAI2377_with_screenshots.pptx) preserves all original slides and appends two screenshot-only slides for CodeGremlin and Love Capsule.
+- [`Pf_HoangLe_ITAI2377_with_screenshots.pptx`](Pf_HoangLe_ITAI2377_with_screenshots.pptx) preserves the original slides and appends two screenshot-only slides for CodeGremlin and Love Capsule.
 - [`screenshots/`](screenshots/) contains the two captured project interfaces.
